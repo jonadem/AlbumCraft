@@ -3064,7 +3064,7 @@ impl App {
 }
 
 impl eframe::App for App {
-    fn on_exit(&mut self) {
+    fn on_exit(&mut self, _gl: Option<&eframe::glow::Context>) {
         // Closing the window saved everything in its last frame. On macOS the app can also end
         // without a close request (Quit in winit's app menu, ⌘Q, logging out): save what is left.
         self.save_catalogue(0.0, true);
