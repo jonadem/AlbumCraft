@@ -79,6 +79,7 @@ video = ["albumcraft-core/video"]
 heif = ["albumcraft-core/heif"]
 # AVIF photos (AV1). Without it, they are left out of the library.
 avif = ["albumcraft-core/avif"]
+glow = ["eframe/glow"]
 
 [dependencies]
 albumcraft-core.workspace = true
